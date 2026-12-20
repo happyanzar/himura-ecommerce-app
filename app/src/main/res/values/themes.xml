@@ -1,0 +1,10 @@
+<resources>
+ <style name="Theme.Himura" parent="android:Theme.Material.Light.NoActionBar">
+  <item name="android:statusBarColor">#000000</item>
+  <item name="android:navigationBarColor">#FFFFFF</item>
+  <item name="android:windowLightStatusBar">false</item>
+ </style>
+ <style name="Theme.Himura.Splash" parent="Theme.Himura">
+  <item name="android:windowBackground">@drawable/splash_background</item>
+ </style>
+</resources>
